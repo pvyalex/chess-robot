@@ -1,0 +1,1001 @@
+[A1] >> ok
+✓ Recorded A1
+
+============================================================
+CALIBRATING: H1
+============================================================
+
+IK predicted angles:
+  Base:      125°
+  Shoulder:   88°
+  Elbow:      46°
+  Wrist:     -54°
+
+Moving to predicted position...
+   Robot: OK:125,88,46,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[H1] >> set s 40
+Sent: B125,S40,E46,W-54  Response: OK:125,40,46,0
+
+[H1] >> set b 135
+Sent: B135,S40,E46,W-54  Response: OK:135,40,46,0
+
+[H1] >> set b 130
+Sent: B130,S40,E46,W-54  Response: OK:130,40,46,0
+
+[H1] >> set b 127
+Sent: B127,S40,E46,W-54  Response: OK:127,40,46,0
+
+[H1] >> ok
+✓ Recorded H1
+
+============================================================
+CALIBRATING: A8
+============================================================
+
+IK predicted angles:
+  Base:       62°
+  Shoulder:  110°
+  Elbow:     112°
+  Wrist:      -9°
+
+Moving to predicted position...
+   Robot: OK:62,110,112,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[A8] >> set e 140
+Sent: B62,S110,E140,W-9  Response: OK:62,110,140,0
+
+[A8] >> set s 70
+Sent: B62,S70,E140,W-9  Response: OK:62,70,140,0
+
+[A8] >> set s 80
+Sent: B62,S80,E140,W-9  Response: OK:62,80,140,0
+
+[A8] >> set s 90
+Sent: B62,S90,E140,W-9  Response: OK:62,90,140,0
+
+[A8] >> set b 60
+Sent: B60,S90,E140,W-9  Response: OK:60,90,140,0
+
+[A8] >> set b 59
+Sent: B59,S90,E140,W-9  Response: OK:59,90,140,0
+
+[A8] >> set b 100
+Sent: B100,S90,E140,W-9  Response: OK:100,90,140,0
+
+[A8] >> set b 59
+Sent: B59,S90,E140,W-9  Response: OK:59,90,140,0
+
+[A8] >> set b 100
+Sent: B100,S90,E140,W-9  Response: OK:100,90,140,0
+
+[A8] >> set b 55 
+Sent: B55,S90,E140,W-9  Response: OK:55,90,140,0
+
+[A8] >> set e 138
+Sent: B55,S90,E138,W-9  Response: OK:55,90,138,0
+
+[A8] >> ok
+✓ Recorded A8
+
+============================================================
+CALIBRATING: H8
+============================================================
+
+IK predicted angles:
+  Base:      149°
+  Shoulder:  110°
+  Elbow:     112°
+  Wrist:      -9°
+
+Moving to predicted position...
+   Robot: OK:149,110,112,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[H8] >> set s 90
+Sent: B149,S90,E112,W-9  Response: OK:149,90,112,0
+
+[H8] >> set e 138
+Sent: B149,S90,E138,W-9  Response: OK:149,90,138,0
+
+[H8] >> set e 135
+Sent: B149,S90,E135,W-9  Response: OK:149,90,135,0
+
+[H8] >> ok
+✓ Recorded H8
+
+============================================================
+CALIBRATING: D1
+============================================================
+
+IK predicted angles:
+  Base:      103°
+  Shoulder:   91°
+  Elbow:      54°
+  Wrist:     -49°
+
+Moving to predicted position...
+   Robot: OK:103,91,54,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[D1] >> set s 40
+Sent: B103,S40,E54,W-49  Response: OK:103,40,54,0
+
+[D1] >> set s 42
+Sent: B103,S42,E54,W-49  Response: OK:103,42,54,0
+
+[D1] >> set s 45
+Sent: B103,S45,E54,W-49  Response: OK:103,45,54,0
+
+[D1] >> ok
+✓ Recorded D1
+
+============================================================
+CALIBRATING: E1
+============================================================
+
+IK predicted angles:
+  Base:      108°
+  Shoulder:   91°
+  Elbow:      54°
+  Wrist:     -49°
+
+Moving to predicted position...
+   Robot: OK:108,91,54,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[E1] >> set s 40
+Sent: B108,S40,E54,W-49  Response: OK:108,40,54,0
+
+[E1] >> set s 50
+Sent: B108,S50,E54,W-49  Response: OK:108,50,54,0
+
+[E1] >> set b 113
+Sent: B113,S50,E54,W-49  Response: OK:113,50,54,0
+
+[E1] >> set b 110
+Sent: B110,S50,E54,W-49  Response: OK:110,50,54,0
+
+[E1] >> set s 45
+Sent: B110,S45,E54,W-49  Response: OK:110,45,54,0
+
+[E1] >> ok
+✓ Recorded E1
+
+============================================================
+CALIBRATING: D8
+============================================================
+
+IK predicted angles:
+  Base:       98°
+  Shoulder:  110°
+  Elbow:     122°
+  Wrist:       1°
+
+Moving to predicted position...
+   Robot: OK:98,110,122,1
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[D8] >> set s 90
+Sent: B98,S90,E122,W1  Response: OK:98,90,122,1
+
+[D8] >> set e 130
+Sent: B98,S90,E130,W1  Response: OK:98,90,130,1
+
+[D8] >> set s 90
+Sent: B98,S90,E130,W1  Response: OK:98,90,130,1
+
+[D8] >> set s 100
+Sent: B98,S100,E130,W1  Response: OK:98,100,130,1
+
+[D8] >> set e 160
+Sent: B98,S100,E160,W1  Response: OK:98,100,160,1
+
+[D8] >> set b 95
+Sent: B95,S100,E160,W1  Response: OK:95,100,160,1
+
+[D8] >> set b 90
+Sent: B90,S100,E160,W1  Response: OK:90,100,160,1
+
+[D8] >> set s 80
+Sent: B90,S80,E160,W1  Response: OK:90,80,160,1
+
+[D8] >> set s 85
+Sent: B90,S85,E160,W1  Response: OK:90,85,160,1
+
+[D8] >> ok
+✓ Recorded D8
+
+============================================================
+CALIBRATING: E8
+============================================================
+
+IK predicted angles:
+  Base:      113°
+  Shoulder:  110°
+  Elbow:     122°
+  Wrist:       1°
+
+Moving to predicted position...
+   Robot: OK:113,110,122,1
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[E8] >> set e 160
+Sent: B113,S110,E160,W1  Response: OK:113,110,160,1
+
+[E8] >> set s 85  
+Sent: B113,S85,E160,W1  Response: OK:113,85,160,1
+
+[E8] >> set b 110
+Sent: B110,S85,E160,W1  Response: OK:110,85,160,1
+
+[E8] >> ok
+✓ Recorded E8
+
+============================================================
+CALIBRATING: A4
+============================================================
+
+IK predicted angles:
+  Base:       80°
+  Shoulder:  101°
+  Elbow:      80°
+  Wrist:     -33°
+
+Moving to predicted position...
+   Robot: OK:80,101,80,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[A4] >> set s 50
+Sent: B80,S50,E80,W-33  Response: OK:80,50,80,0
+
+[A4] >> set s 50
+Sent: B80,S50,E80,W-33  Response: OK:80,50,80,0
+
+[A4] >> set s 60
+Sent: B80,S60,E80,W-33  Response: OK:80,60,80,0
+
+[A4] >> set s 70
+Sent: B80,S70,E80,W-33  Response: OK:80,70,80,0
+
+[A4] >> set e 100
+Sent: B80,S70,E100,W-33  Response: OK:80,70,100,0
+
+[A4] >> set b 82
+Sent: B82,S70,E100,W-33  Response: OK:82,70,100,0
+
+[A4] >> set b 75
+Sent: B75,S70,E100,W-33  Response: OK:75,70,100,0
+
+[A4] >> set b 78
+Sent: B78,S70,E100,W-33  Response: OK:78,70,100,0
+
+[A4] >> ok
+✓ Recorded A4
+
+============================================================
+CALIBRATING: H4
+============================================================
+
+IK predicted angles:
+  Base:      131°
+  Shoulder:  101°
+  Elbow:      80°
+  Wrist:     -33°
+
+Moving to predicted position...
+   Robot: OK:131,101,80,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[H4] >> set e 100
+Sent: B131,S101,E100,W-33  Response: OK:131,101,100,0
+
+[H4] >> set e 100
+Sent: B131,S101,E100,W-33  Response: OK:131,101,100,0
+
+[H4] >> set s 70
+Sent: B131,S70,E100,W-33  Response: OK:131,70,100,0
+
+[H4] >> ok
+✓ Recorded H4
+
+============================================================
+CALIBRATING: D4
+============================================================
+
+IK predicted angles:
+  Base:      102°
+  Shoulder:  103°
+  Elbow:      87°
+  Wrist:     -28°
+
+Moving to predicted position...
+   Robot: OK:102,103,87,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[D4] >> set s 60
+Sent: B102,S60,E87,W-28  Response: OK:102,60,87,0
+
+[D4] >> set s 80
+Sent: B102,S80,E87,W-28  Response: OK:102,80,87,0
+
+[D4] >> set s 70
+Sent: B102,S70,E87,W-28  Response: OK:102,70,87,0
+
+[D4] >> set e 100
+Sent: B102,S70,E100,W-28  Response: OK:102,70,100,0
+
+[D4] >> set e 105
+Sent: B102,S70,E105,W-28  Response: OK:102,70,105,0
+
+[D4] >> set e 103
+Sent: B102,S70,E103,W-28  Response: OK:102,70,103,0
+
+[D4] >> ok
+✓ Recorded D4
+
+============================================================
+CALIBRATING: E4
+============================================================
+
+IK predicted angles:
+  Base:      109°
+  Shoulder:  103°
+  Elbow:      87°
+  Wrist:     -28°
+
+Moving to predicted position...
+   Robot: OK:109,103,87,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[E4] >> set s 70 
+Sent: B109,S70,E87,W-28  Response: OK:109,70,87,0
+
+[E4] >> set e 100
+Sent: B109,S70,E100,W-28  Response: OK:109,70,100,0
+
+[E4] >> set e 110
+Sent: B109,S70,E110,W-28  Response: OK:109,70,110,0
+
+[E4] >> set e 108
+Sent: B109,S70,E108,W-28  Response: OK:109,70,108,0
+
+[E4] >> set e 109
+Sent: B109,S70,E109,W-28  Response: OK:109,70,109,0
+
+[E4] >> set e 107
+Sent: B109,S70,E107,W-28  Response: OK:109,70,107,0
+
+[E4] >> set b 108
+Sent: B108,S70,E107,W-28  Response: OK:108,70,107,0
+
+[E4] >> ok
+✓ Recorded E4
+
+============================================================
+CALIBRATING: C1
+============================================================
+
+IK predicted angles:
+  Base:       97°
+  Shoulder:   91°
+  Elbow:      53°
+  Wrist:     -50°
+
+Moving to predicted position...
+   Robot: OK:97,91,53,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[C1] >> set s 40
+Sent: B97,S40,E53,W-50  Response: OK:97,40,53,0
+
+[C1] >> ok
+✓ Recorded C1
+
+============================================================
+CALIBRATING: F1
+============================================================
+
+IK predicted angles:
+  Base:      114°
+  Shoulder:   91°
+  Elbow:      53°
+  Wrist:     -50°
+
+Moving to predicted position...
+   Robot: OK:114,91,53,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[F1] >> set s 40
+Sent: B114,S40,E53,W-50  Response: OK:114,40,53,0
+
+[F1] >> set b 120
+Sent: B120,S40,E53,W-50  Response: OK:120,40,53,0
+
+[F1] >> set b 117
+Sent: B117,S40,E53,W-50  Response: OK:117,40,53,0
+
+[F1] >> ok
+✓ Recorded F1
+
+============================================================
+CALIBRATING: C8
+============================================================
+
+IK predicted angles:
+  Base:       84°
+  Shoulder:  110°
+  Elbow:     120°
+  Wrist:      -1°
+
+Moving to predicted position...
+   Robot: OK:84,110,120,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[C8] >> set e 160
+Sent: B84,S110,E160,W-1  Response: OK:84,110,160,0
+
+[C8] >> set e 150
+Sent: B84,S110,E150,W-1  Response: OK:84,110,150,0
+
+[C8] >> set s 90 
+Sent: B84,S90,E150,W-1  Response: OK:84,90,150,0
+
+[C8] >> ok
+✓ Recorded C8
+
+============================================================
+CALIBRATING: F8
+============================================================
+
+IK predicted angles:
+  Base:      127°
+  Shoulder:  110°
+  Elbow:     120°
+  Wrist:      -1°
+
+Moving to predicted position...
+   Robot: OK:127,110,120,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[F8] >> set s 90
+Sent: B127,S90,E120,W-1  Response: OK:127,90,120,0
+
+[F8] >> set e 150
+Sent: B127,S90,E150,W-1  Response: OK:127,90,150,0
+
+[F8] >> set b 126
+Sent: B126,S90,E150,W-1  Response: OK:126,90,150,0
+
+[F8] >> ok
+✓ Recorded F8
+
+============================================================
+CALIBRATING: B1
+============================================================
+
+IK predicted angles:
+  Base:       92°
+  Shoulder:   90°
+  Elbow:      50°
+  Wrist:     -52°
+
+Moving to predicted position...
+   Robot: OK:92,90,50,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[B1] >> set s 40 
+Sent: B92,S40,E50,W-52  Response: OK:92,40,50,0
+
+[B1] >> ok
+✓ Recorded B1
+
+============================================================
+CALIBRATING: G1
+============================================================
+
+IK predicted angles:
+  Base:      119°
+  Shoulder:   90°
+  Elbow:      50°
+  Wrist:     -52°
+
+Moving to predicted position...
+   Robot: OK:119,90,50,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[G1] >> set s 40
+Sent: B119,S40,E50,W-52  Response: OK:119,40,50,0
+
+[G1] >> set b 121
+Sent: B121,S40,E50,W-52  Response: OK:121,40,50,0
+
+[G1] >> ok
+✓ Recorded G1
+
+============================================================
+CALIBRATING: B8
+============================================================
+
+IK predicted angles:
+  Base:       72°
+  Shoulder:  110°
+  Elbow:     116°
+  Wrist:      -5°
+
+Moving to predicted position...
+   Robot: OK:72,110,116,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[B8] >> set s 90
+Sent: B72,S90,E116,W-5  Response: OK:72,90,116,0
+
+[B8] >> set e 140
+Sent: B72,S90,E140,W-5  Response: OK:72,90,140,0
+
+[B8] >> set b 70
+Sent: B70,S90,E140,W-5  Response: OK:70,90,140,0
+
+[B8] >> ok
+✓ Recorded B8
+
+============================================================
+CALIBRATING: G8
+============================================================
+
+IK predicted angles:
+  Base:      140°
+  Shoulder:  110°
+  Elbow:     116°
+  Wrist:      -5°
+
+Moving to predicted position...
+   Robot: OK:140,110,116,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[G8] >> set s 90
+Sent: B140,S90,E116,W-5  Response: OK:140,90,116,0
+
+[G8] >> set e 149
+Sent: B140,S90,E149,W-5  Response: OK:140,90,149,0
+
+[G8] >> ok
+✓ Recorded G8
+
+============================================================
+CALIBRATING: A3
+============================================================
+
+IK predicted angles:
+  Base:       83°
+  Shoulder:   98°
+  Elbow:      71°
+  Wrist:     -39°
+
+Moving to predicted position...
+   Robot: 83,98,71,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[A3] >> set s 50
+Sent: B83,S50,E71,W-39  Response: OK:83,50,71,0
+
+[A3] >> set s 60
+Sent: B83,S60,E71,W-39  Response: OK:83,60,71,0
+
+[A3] >> set e 90
+Sent: B83,S60,E90,W-39  Response: OK:83,60,90,0
+
+[A3] >> set e 88
+Sent: B83,S60,E88,W-39  Response: OK:83,60,88,0
+
+[A3] >> ok
+✓ Recorded A3
+
+============================================================
+CALIBRATING: H3
+============================================================
+
+IK predicted angles:
+  Base:      128°
+  Shoulder:   98°
+  Elbow:      71°
+  Wrist:     -39°
+
+Moving to predicted position...
+   Robot: OK:128,98,71,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[H3] >> set e 88
+Sent: B128,S98,E88,W-39  Response: OK:128,98,88,0
+
+[H3] >> set s 60\
+Invalid angle format
+
+[H3] >> set s 60 
+Sent: B128,S60,E88,W-39  Response: OK:128,60,88,0
+
+[H3] >> ok
+✓ Recorded H3
+
+============================================================
+CALIBRATING: A6
+============================================================
+
+IK predicted angles:
+  Base:       73°
+  Shoulder:  106°
+  Elbow:      97°
+  Wrist:     -21°
+
+Moving to predicted position...
+   Robot: OK:73,106,97,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[A6] >> set s 60
+Sent: B73,S60,E97,W-21  Response: OK:73,60,97,0
+
+[A6] >> set s 70
+Sent: B73,S70,E97,W-21  Response: OK:73,70,97,0
+
+[A6] >> set e 110
+Sent: B73,S70,E110,W-21  Response: OK:73,70,110,0
+
+[A6] >> set e 115
+Sent: B73,S70,E115,W-21  Response: OK:73,70,115,0
+
+[A6] >> set s 75
+Sent: B73,S75,E115,W-21  Response: OK:73,75,115,0
+
+[A6] >> set s 80
+Sent: B73,S80,E115,W-21  Response: OK:73,80,115,0
+
+[A6] >> set e 130
+Sent: B73,S80,E130,W-21  Response: OK:73,80,130,0
+
+[A6] >> set s 78
+Sent: B73,S78,E130,W-21  Response: OK:73,78,130,0
+
+[A6] >> set e 125
+Sent: B73,S78,E125,W-21  Response: OK:73,78,125,0
+
+[A6] >> set e 120
+Sent: B73,S78,E120,W-21  Response: OK:73,78,120,0
+
+[A6] >> set s 75
+Sent: B73,S75,E120,W-21  Response: OK:73,75,120,0
+
+[A6] >> ok
+✓ Recorded A6
+
+============================================================
+CALIBRATING: H6
+============================================================
+
+IK predicted angles:
+  Base:      138°
+  Shoulder:  106°
+  Elbow:      97°
+  Wrist:     -21°
+
+Moving to predicted position...
+   Robot: OK:138,106,97,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[H6] >> set e 120
+Sent: B138,S106,E120,W-21  Response: OK:138,106,120,0
+
+[H6] >> set s 75
+Sent: B138,S75,E120,W-21  Response: OK:138,75,120,0
+
+[H6] >> ok 
+✓ Recorded H6
+
+============================================================
+CALIBRATING: C3
+============================================================
+
+IK predicted angles:
+  Base:       95°
+  Shoulder:  100°
+  Elbow:      76°
+  Wrist:     -35°
+
+Moving to predicted position...
+   Robot: OK:95,100,76,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[C3] >> set e 90
+Sent: B95,S100,E90,W-35  Response: OK:95,100,90,0
+
+[C3] >> set s 60
+Sent: B95,S60,E90,W-35  Response: OK:95,60,90,0
+
+[C3] >> ok  
+✓ Recorded C3
+
+============================================================
+CALIBRATING: F3
+============================================================
+
+IK predicted angles:
+  Base:      116°
+  Shoulder:  100°
+  Elbow:      76°
+  Wrist:     -35°
+
+Moving to predicted position...
+   Robot: OK:116,100,76,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[F3] >> set s 50
+Sent: B116,S50,E76,W-35  Response: OK:116,50,76,0
+
+[F3] >> set s 60
+Sent: B116,S60,E76,W-35  Response: OK:116,60,76,0
+
+[F3] >> set e 90
+Sent: B116,S60,E90,W-35  Response: OK:116,60,90,0
+
+[F3] >> set e 85
+Sent: B116,S60,E85,W-35  Response: OK:116,60,85,0
+
+[F3] >> ok
+✓ Recorded F3
+
+============================================================
+CALIBRATING: C6
+============================================================
+
+IK predicted angles:
+  Base:       91°
+  Shoulder:  108°
+  Elbow:     104°
+  Wrist:     -16°
+
+Moving to predicted position...
+   Robot: OK:91,108,104,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[C6] >> set s 100
+Sent: B91,S100,E104,W-16  Response: OK:91,100,104,0
+
+[C6] >> set e 100
+Sent: B91,S100,E100,W-16  Response: OK:91,100,100,0
+
+[C6] >> set e 120
+Sent: B91,S100,E120,W-16  Response: OK:91,100,120,0
+
+[C6] >> set s 80
+Sent: B91,S80,E120,W-16  Response: OK:91,80,120,0
+
+[C6] >> set b 95
+Sent: B95,S80,E120,W-16  Response: OK:95,80,120,0
+
+[C6] >> set b 87
+Sent: B87,S80,E120,W-16  Response: OK:87,80,120,0
+
+[C6] >> set s 115
+Sent: B87,S115,E120,W-16  Response: OK:87,115,120,0
+
+[C6] >> set s 125
+Sent: B87,S125,E120,W-16  Response: OK:87,125,120,0
+
+[C6] >> set e 130
+Sent: B87,S125,E130,W-16  Response: OK:87,125,130,0
+
+[C6] >> skip
+Skipping C6
+
+============================================================
+CALIBRATING: F6
+============================================================
+
+IK predicted angles:
+  Base:      121°
+  Shoulder:  108°
+  Elbow:     104°
+  Wrist:     -16°
+
+Moving to predicted position...
+   Robot: OK:121,108,104,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[F6] >> skip
+Skipping F6
+
+============================================================
+CALIBRATING: D3
+============================================================
+
+IK predicted angles:
+  Base:      102°
+  Shoulder:  100°
+  Elbow:      77°
+  Wrist:     -35°
+
+Moving to predicted position...
+   Robot: OK:102,100,77,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[D3] >> skip
+Skipping D3
+
+============================================================
+CALIBRATING: E3
+============================================================
+
+IK predicted angles:
+  Base:      109°
+  Shoulder:  100°
+  Elbow:      77°
+  Wrist:     -35°
+
+Moving to predicted position...
+   Robot: OK:109,100,77,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[E3] >> skip
+Skipping E3
+
+============================================================
+CALIBRATING: D6
+============================================================
+
+IK predicted angles:
+  Base:      100°
+  Shoulder:  108°
+  Elbow:     105°
+  Wrist:     -15°
+
+Moving to predicted position...
+   Robot: OK:100,108,105,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[D6] >> skip
+Skipping D6
+
+============================================================
+CALIBRATING: E6
+============================================================
+
+IK predicted angles:
+  Base:      111°
+  Shoulder:  108°
+  Elbow:     105°
+  Wrist:     -15°
+
+Moving to predicted position...
+   Robot: OK:111,108,105,0
+
+Now adjust servos to align gripper with piece center.
+Commands: b+/b-, s+/s-, e+/e-, w+/w-, set b 95, show, ok, skip, quit
+
+[E6] >> skip
+Skipping E6
+
+Returning to BASE...
+Deconectat
+
+✓ Collected 26 reference points
+Astept ESP32 boot pe COM3...
+Robot conectat!
+
+============================================================
+FITTED PARAMETERS (Least-Squares)
+============================================================
+
+Base:      scale=1.1220, offset=4.0197, RMSE=2.20°
+Shoulder:  scale=1.7636, offset=-162.5144, RMSE=2.67°
+Elbow:     scale=-1.3034, offset=203.2230, RMSE=3.65°
+Wrist:     scale=1.0028, offset=90.4439, RMSE=0.27°
+
+============================================================
+RESIDUALS PER SQUARE
+============================================================
+Square  base_err  shldr_err  elbow_err  wrist_err
+  A1       +1.7      +2.8        +0.3       +0.1
+  A3       +1.6      +1.6        +7.0       -0.0
+  A4       -0.7      +3.6        +4.7       -0.5
+  A6       +1.6      -3.8        +0.1       -0.4
+  A8       -4.5      +3.6        -2.3       +0.3
+  B1       +1.3      -0.7        -1.3       -0.3
+  B8       +0.3      +2.1        -7.2       -0.2
+  C1       +0.6      -3.0        -2.0       +0.2
+  C3       +0.5      -3.1        +0.7       +0.3
+  C8       +1.6      +1.5        -2.3       +0.2
+  D1       +0.9      +0.9        -2.8       +0.4
+  D4       +1.0      -1.8        -2.4       -0.2
+  D8       -7.2      -3.5        +5.0       +0.2
+  E1       +2.1      +0.9        -2.8       +0.4
+  E4       -1.0      -1.8        +1.6       -0.2
+  E8       -2.8      -3.5        +5.0       +0.2
+  F1       +3.4      -3.0        -2.0       +0.2
+  F3       +0.5      -3.1        -4.3       +0.3
+  F8       -1.6      +1.5        -2.3       +0.2
+  G1       +1.7      -0.7        -1.3       -0.3
+  G8       -0.3      +2.1        +1.8       -0.2
+  H1       +2.3      +2.8        +0.3       +0.1
+  H3       -0.6      +1.6        +7.0       -0.0
+  H4       -0.3      +3.6        +4.7       -0.5
+  H6       -0.6      -3.8        +0.1       -0.4
+  H8       -1.5      +3.6        -5.3       +0.3
+
+✓ Parameters saved to calibration_3dof.json
+
+============================================================
+UPDATE chess_robot_3dof_ik.py WITH:
+============================================================
+
+@dataclass
+class RobotConfig:
+    ...
+    base_scale: float = 1.1220
+    base_offset: float = 4.0197
+    shoulder_scale: float = 1.7636
+    shoulder_offset: float = -162.5144
+    elbow_scale: float = -1.3034
+    elbow_offset: float = 203.2230
+    wrist_scale: float = 1.0028
+    wrist_offset: float = 90.4439
